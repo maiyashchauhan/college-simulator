@@ -64,5 +64,5 @@ python yash.py
    git remote add origin https://github.com/<YOUR_USERNAME>/<YOUR_REPO_NAME>.git
    git push -u origin main
    ```
-2. Go to [share.streamlit.io](https://share.streamlit.io) and log in with GitHub.
-3. Click **"New app"**, select your repository, set the main file path to `app.py`, and click **"Deploy!"**.
+https://college-bunk-simulator-tz9uksqe4txtmpxqyflced.streamlit.app/
+
